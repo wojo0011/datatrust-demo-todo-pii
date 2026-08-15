@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Todo Demo · DataTrust Test Target</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="todo-app">
+    <p class="eyebrow">DATATRUST SYNTHETIC TEST TARGET</p>
+    <h1>Todo List</h1>
+    <p class="lede">A deliberately small browser-only todo app used to demonstrate repository privacy and data-quality assessments.</p>
+    <form id="todo-form">
+      <label for="todo-input">New todo</label>
+      <div class="todo-entry">
+        <input id="todo-input" autocomplete="off" maxlength="100" placeholder="e.g. Review project notes" required />
+        <button type="submit">Add</button>
+      </div>
+    </form>
+    <ul id="todo-list" aria-live="polite"></ul>
+    <p id="empty-state">No todos yet.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

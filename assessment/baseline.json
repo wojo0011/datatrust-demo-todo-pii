@@ -1,0 +1,9 @@
+{
+  "assessment_id":"DT-DEMO-BASELINE-001",
+  "status":"PASS",
+  "scope":"default branch snapshot",
+  "pii_findings":0,
+  "security_findings":0,
+  "data_quality_findings":0,
+  "note":"Synthetic baseline assessment. No direct personal information is present in the repository snapshot."
+}

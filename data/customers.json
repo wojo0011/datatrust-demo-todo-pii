@@ -1,0 +1,5 @@
+[
+  {"customer_id":"CUST-001","segment":"standard","region":"ON"},
+  {"customer_id":"CUST-002","segment":"standard","region":"QC"},
+  {"customer_id":"CUST-003","segment":"priority","region":"NS"}
+]
