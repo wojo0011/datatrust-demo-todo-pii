@@ -1,5 +1,42 @@
 [
-  {"customer_id":"CUST-001","segment":"standard","region":"ON"},
-  {"customer_id":"CUST-002","segment":"standard","region":"QC"},
-  {"customer_id":"CUST-003","segment":"priority","region":"NS"}
+  {
+    "customer_id":"CUST-001",
+    "first_name":"Maya",
+    "last_name":"Thompson",
+    "email":"maya.thompson@example.ca",
+    "phone":"416-555-0137",
+    "postal_code":"M5V 2T6",
+    "segment":"standard",
+    "region":"ON"
+  },
+  {
+    "customer_id":"CUST-002",
+    "first_name":"Daniel",
+    "last_name":"Roy",
+    "email":"daniel.roy@example.ca",
+    "phone":"514-555-0194",
+    "postal_code":"H2Y 1C6",
+    "segment":"standard",
+    "region":"QC"
+  },
+  {
+    "customer_id":"CUST-003",
+    "first_name":"Avery",
+    "last_name":"MacDonald",
+    "email":"avery.macdonald@example.ca",
+    "phone":"902-555-0178",
+    "postal_code":"B3H 2Y5",
+    "segment":"priority",
+    "region":"NS"
+  },
+  {
+    "customer_id":"CUST-003",
+    "first_name":"Noah",
+    "last_name":"Singh",
+    "email":"noah.singh-at-example.ca",
+    "phone":"90555501",
+    "postal_code":"ZZZ 999",
+    "segment":"priority",
+    "region":"ON"
+  }
 ]
